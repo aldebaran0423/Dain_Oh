@@ -379,7 +379,7 @@ function TxtAppend(el, toAppend, interval=2000, typingSpeed=100) {
 document.addEventListener("DOMContentLoaded", function() {
   const el = document.querySelector(".txt-append");
   if (el) {
-    const words = ["#\u00a0Demand-Responsive Transit", "#\u00a0Autonomous Transit", "#\u00a0Causal Inference"];
+    const words = ["#\u00a0Data analysis", "#\u00a0AI", "#\u00a0Causal Inference", "#\u00a0Spatial Analysis"];
     new TxtAppend(el, words, 1500, 100);
   }
 });
