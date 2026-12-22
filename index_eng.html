@@ -23,6 +23,23 @@
 	<link rel="stylesheet" href="css/icomoon.css">
 	<link rel="stylesheet" href="css/style.css">
 	<link rel="icon" href="images/favicon.png" type="image/png"> <!--favicon-->
+	<style>
+		/* readability */
+		.resume-wrap p, .resume-wrap .text > div, .resume-list, .about-info li span:last-child, #about-section p { color: #555; }
+		.resume-wrap h2 { font-size: 20px; line-height: 1.4; }
+		.resume-wrap .position { font-size: 16px; }
+		.resume-wrap .text { flex: 1; min-width: 0; }
+		.resume-wrap .text > .d-flex { justify-content: space-between; }
+		.resume-list { padding-left: 18px; margin: 8px 0; }
+		.resume-list li { margin-bottom: 8px; line-height: 1.6; }
+		.resume-list b { color: #222; }
+		@media (max-width: 767.98px) {
+			.resume-wrap .icon { display: none !important; }
+			.resume-wrap .text { padding-left: 0 !important; }
+			.resume-wrap h2 { font-size: 18px; }
+			.resume-wrap .text > .d-flex { display: block !important; margin-bottom: 8px; }
+		}
+	</style>
 </head>
 
 <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
@@ -46,7 +63,7 @@
 					<li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
 					<li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
 					<li class="nav-item"><a href="#education-section" class="nav-link"><span>Education</span></a></li>
-					<li class="nav-item"><a href="#experience-section" class="nav-link"><span>Experiences</span></a></li>
+					<li class="nav-item"><a href="#experience-section" class="nav-link"><span>Experience</span></a></li>
 					<li class="nav-item"><a href="#projects-section" class="nav-link"><span>Publications</span></a></li>
 					<!--
 					<li class="nav-item"><a href="#side-projects-section" class="nav-link"><span>Side
@@ -102,7 +119,7 @@
 							<p>I study how demand-responsive and autonomous transit reshape existing transit systems, using causal inference and spatiotemporal models to measure their effects and optimization to explore how they should operate.</p>
 							<ul class="about-info mt-4 px-md-0 px-2">
 								<li class="d-flex"><span>Name:</span> <span>Dain Oh</span></li>
-								<li class="d-flex"><span>Address:</span> <span>Paldal-gu, Suwon-si, Gyeonggi-do, Republic of Korea</span></li>
+								<li class="d-flex"><span>Address:</span> <span>Suwon, Republic of Korea</span></li>
 								<li class="d-flex"><span>Email:</span> <span>aldebaran0423@ajou.ac.kr</span></li>
 							</ul>
 						</div>
@@ -195,105 +212,85 @@
 						<h2 class="heading">Education</h2>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-school"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2026.03-</span>
-								<h2>Convergence of Data.Network.AI - Transportation Engineering Doctor of Philosophy</h2>
+								<h2>Ph.D. in Convergence of Data.Network.AI – Transportation Engineering</h2>
 								<span class="position">Ajou University</span>
-								<!--<p>Specialized in demand-responsive transit systems analysis and causal inference methods. Developed expertise in spatial-temporal data analysis, policy impact evaluation, and advanced statistical modeling for transportation planning.</p>-->
+								<p>Advisor: Prof. Eui-Jin Kim</p>
 							</div>
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-school"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2024.09-2026.02</span>
-								<h2>Convergence of Data.Network.AI - Transportation Engineering Master of Science</h2>
+								<h2>M.S. in Convergence of Data.Network.AI – Transportation Engineering</h2>
 								<span class="position">Ajou University</span>
-								<p>Specialized in demand-responsive transit systems analysis and causal inference methods. Developed expertise in spatial-temporal data analysis, policy impact evaluation, and advanced statistical modeling for transportation planning.</p>
+								<p><b class="text-dark">Thesis : </b><a target="_blank" href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&amp;control_no=c2fc88f20fd3191affe0bdc3ef48d419&amp;keyword=%EC%98%A4%EB%8B%A4%EC%9D%B8">Causal Inference of Demand-Responsive Transit Implementation and Bridging Technology Adoption in Aging Societies</a></p>
 							</div>
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-school"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2021.03-2024.08</span>
-								<h2>Department of Transportation System Engineering Bachelor of Science</h2>
+								<h2>B.S. in Transportation System Engineering</h2>
 								<span class="position">Ajou University</span>
-								<p>Comprehensive foundation in transportation engineering principles with focus on data-driven approaches. Gained practical experience through ITS implementation projects and developed strong analytical skills in mobility, traffic data processing and GIS applications.</p>
 							</div>
 						</div>
 					</div>
-
 					<div id="page-2" class="page two">
-						<h2 id="experience-section" class="heading">Work Experience</h2>
+						<h2 id="experience-section" class="heading">Experience</h2>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-briefcase"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2026.03-</span>
-								<h2>Ph.D Student Researcher</h2>
-								<span class="position">Ajou University Explainable Mobility Intelligence Lab</span><br />
-								<!--<p>Research on transportation demand forecasting using structural causal models and Seoul bus route optimization projects<br /></p>-->
-								<b class="text-primary">Technical Skills</b>
-								<p>Python, R, QGIS</p>
-								<b class="text-primary">Key Projects/Responsibilities </b>
-								<div>
-									<div> - Global Interoperability Validation of Autonomous Public Transportation Services</div>
-									<div> - A Study on Improving Future Road Policies through the Development of an AI-based OD Forecasting Framework</div>
-									<div> - Next-Gen Engineer Program</div>
-								</div>
+								<h2>Ph.D. Student Researcher</h2>
+								<span class="position">Explainable Mobility Intelligence Lab, Ajou University</span>
+								<ul class="resume-list">
+									<li><b>Global Interoperability Validation of Autonomous Public Transportation Services</b> (KAIA)<br />Developed a three-axis classification of autonomous public transport services and modeled autonomous DRT operations in rural Cheongju</li>
+									<li><b>AI-based OD Forecasting Framework for Future Road Policies</b> (Korea Expressway Corporation)<br />Designed travel behavior surveys on autonomous vehicle use; developing methods to incorporate the results into origin–destination demand estimates</li>
+									<li><b>Next-Gen Engineer Program</b><br />Mentor for an undergraduate capstone team</li>
+								</ul>
+								<p><b class="text-dark">Tools : </b>Python, R, QGIS</p>
 							</div>
-
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-briefcase"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2024.09-2026.02</span>
-								<h2>Master's Student Researcher</h2>
-								<span class="position">Ajou University Explainable Mobility Intelligence Lab</span>
-								<p>Research on transportation demand forecasting using structural causal models and Seoul bus route optimization projects<br /></p>
-								<b class="text-primary">Technical Skills</b>
-								<p>Python, R, QGIS</p>
-								<b class="text-primary">Key Projects/Responsibilities </b>
-								<div>
-									<div> - Transportation big data analysis(w.smartcard data) for Seoul bus route optimization</div>
-									<div> - Structural causal modeling for transportation demand forecasting using Python and R</div>
-									<div> - Spatial data visualization and policy impact analysis using QGIS</div>
-								</div>
+								<h2>M.S. Student Researcher</h2>
+								<span class="position">Explainable Mobility Intelligence Lab, Ajou University</span>
+								<ul class="resume-list">
+									<li><b>Comprehensive Reorganization Plan for Seoul City Bus Route System</b><br />Analyzed route overlap and bus rapid transit using smart card data</li>
+									<li><b>Travel demand modeling</b><br />Applied structural causal models to transportation demand forecasting</li>
+								</ul>
 							</div>
-
 						</div>
-
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-briefcase"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2024.01-2024.08</span>
 								<h2>Undergraduate Research Assistant</h2>
-								<span class="position">Ajou University Explainable Mobility Intelligence Lab</span>
-								<p>Research on transportation demand forecasting and DRT operation optimization using AI and mobility data fusion<br /></p>
-								<b class="text-primary">Technical Skills</b>
-								<p>Python, R, QGIS</p>
-								<b class="text-primary">Key Projects/Responsibilities </b>
-								<div>
-									<div> - Mobility big data preprocessing pipeline development (Python, R)</div>
-									<div> - Transportation simulation optimization and accuracy validation for DRT planning and operation</div>
-								</div>
+								<span class="position">Explainable Mobility Intelligence Lab, Ajou University</span>
+								<ul class="resume-list">
+									<li><b>Development of DRT Trip Generation Model for Traffic Simulation</b> (Studio G)<br />Developed a DRT trip generation model, built mobility data preprocessing pipelines, and tested spatial units for travel pattern prediction</li>
+								</ul>
 							</div>
-
 						</div>
-
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-briefcase"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2023.06-2023.08</span>
@@ -301,7 +298,6 @@
 								<span class="position">Utopia Traffic Information Co., Ltd.</span>
 								<p>University field practicum; supported documentation for ITS projects, including the basic design of a cooperative automated driving testbed</p>
 							</div>
-
 						</div>
 					</div>
 					<div id="page-4" class="page four">
@@ -309,7 +305,7 @@
 						<b class="text-primary">Awards</b>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-trophy"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2026</span>
@@ -326,7 +322,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-trophy"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2025</span>
@@ -343,7 +339,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-trophy"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2025</span>
@@ -360,7 +356,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-trophy"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2024</span>
@@ -379,12 +375,15 @@
 						<b class="text-primary">Scholarships &amp; Grants</b>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-ribbon"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2026</span>
 								<div class="d-flex">
-									<h2>National Science &amp; Technology Excellence Scholarship (Ph.D.)</h2>
+									<h2>Science and Engineering Doctoral Excellence Scholarship</h2>
+									<div>&nbsp;<a class="btn btn-outline-secondary" target="_blank"
+											href="https://emilab.kr/news/se8gTezLzzjB9UmO8w47">LINK</a>
+									</div>
 								</div>
 								<span class="position">Scholarship recipient</span>
 								<div> <b class="text-dark">Funding Organization : </b>Ministry of Science and ICT; Korea Student Aid Foundation
@@ -393,7 +392,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-ribbon"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2025, 2026</span>
@@ -416,43 +415,22 @@
 						</p>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-paper"></span>
 							</div>
 							<div class="text pl-3">
-								<span class="date">2026</span>
+								<span class="date">2027</span>
 								<div class="d-flex">
-									<h2>Impact of Bridging Technology on Older Adults’ Use of Demand-Responsive Transit in a Super-Aged Society</h2>
-									<div>&nbsp;<a class="btn btn-outline-secondary" target="_blank"
-											href="https://www.sciencedirect.com/science/article/pii/S0965856425004586?via%3Dihub">LINK</a>
-									</div>
+									<h2>Multidimensional Classification and Regulatory Analysis of Autonomous Mobility Services: Route Flexibility, Safety Attendant Placement, and Governance</h2>
 								</div>
-								<span class="position">Oh, D.†, Lee, E.†, Kim, H., Kim, E.J.*</span>
-								<div> <b class="text-dark">Journal : </b>Transportation Research Part A: Policy and Practice (2026)
+								<span class="position">Oh, D., Kim, S., Hur, K., Bahk, Y.*</span>
+								<div> <b class="text-dark">Journal : </b>Journal of Korean Society of Transportation (2027, accepted; in Korean)
 								</div>
-								<div> <b class="text-dark">Keywords : </b> Super-aged society, Smart mobility, Older adults, Causal inference, Bridging technology, Digital literacy </div>
+								<div> <b class="text-dark">Keywords : </b> Autonomous public transport, Classification, Route flexibility, Safety attendant, Governance </div>
 							</div>
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
-							</div>
-							<div class="text pl-3">
-								<span class="date">2026</span>
-								<div class="d-flex">
-									<h2>Causal Impacts of Demand Responsive Transit on Public Transit Demand: A Spatial Assessment Framework</h2>
-									<div>&nbsp;<a class="btn btn-outline-secondary" target="_blank"
-											href="https://www.sciencedirect.com/science/article/pii/S0967070X26000181?via%3Dihub">LINK</a>
-									</div>
-								</div>
-								<span class="position">Kim, E.J.†*, Oh, D.†, Kim, H.</span>
-								<div> <b class="text-dark">Journal : </b>Transport Policy (2026)
-								</div>
-								<div> <b class="text-dark">Keywords : </b> Demand responsive transit, Public transit, Causal impact inference, Spatial assessment, Accessibility </div>
-							</div>
-						</div>
-						<div class="resume-wrap d-flex ftco-animate">
-							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-paper"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2026</span>
@@ -470,17 +448,38 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-paper"></span>
 							</div>
 							<div class="text pl-3">
-								<span class="date">2027</span>
+								<span class="date">2026</span>
 								<div class="d-flex">
-									<h2>Multidimensional Classification and Regulatory Analysis of Autonomous Mobility Services: Route Flexibility, Safety Attendant Placement, and Governance</h2>
+									<h2>Causal Impacts of Demand Responsive Transit on Public Transit Demand: A Spatial Assessment Framework</h2>
+									<div>&nbsp;<a class="btn btn-outline-secondary" target="_blank"
+											href="https://www.sciencedirect.com/science/article/pii/S0967070X26000181?via%3Dihub">LINK</a>
+									</div>
 								</div>
-								<span class="position">Oh, D., Kim, S., Hur, K., Bahk, Y.*</span>
-								<div> <b class="text-dark">Journal : </b>Accepted in the Journal of Korean Society of Transportation (2027)
+								<span class="position">Kim, E.J.†*, Oh, D.†, Kim, H.</span>
+								<div> <b class="text-dark">Journal : </b>Transport Policy (2026)
 								</div>
-								<div> <b class="text-dark">Keywords : </b> Autonomous public transport, Classification, Route flexibility, Safety attendant, Governance </div>
+								<div> <b class="text-dark">Keywords : </b> Demand responsive transit, Public transit, Causal impact inference, Spatial assessment, Accessibility </div>
+							</div>
+						</div>
+						<div class="resume-wrap d-flex ftco-animate">
+							<div class="icon d-flex align-items-center justify-content-center">
+								<span class="ion-ios-paper"></span>
+							</div>
+							<div class="text pl-3">
+								<span class="date">2026</span>
+								<div class="d-flex">
+									<h2>Impact of Bridging Technology on Older Adults’ Use of Demand-Responsive Transit in a Super-Aged Society</h2>
+									<div>&nbsp;<a class="btn btn-outline-secondary" target="_blank"
+											href="https://www.sciencedirect.com/science/article/pii/S0965856425004586?via%3Dihub">LINK</a>
+									</div>
+								</div>
+								<span class="position">Oh, D.†, Lee, E.†, Kim, H., Kim, E.J.*</span>
+								<div> <b class="text-dark">Journal : </b>Transportation Research Part A: Policy and Practice (2026)
+								</div>
+								<div> <b class="text-dark">Keywords : </b> Super-aged society, Smart mobility, Older adults, Causal inference, Bridging technology, Digital literacy </div>
 							</div>
 						</div>
 
@@ -496,7 +495,7 @@
 						<h2 id="conferences-section" class="heading">Conferences</h2>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2026.10</span>
@@ -511,7 +510,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2026.09</span>
@@ -526,7 +525,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2026.09</span>
@@ -541,7 +540,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2026.07</span>
@@ -556,7 +555,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2026.01</span>
@@ -572,7 +571,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2025.09</span>
@@ -587,7 +586,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2025.05</span>
@@ -602,7 +601,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2025.04</span>
@@ -617,7 +616,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2025.01</span>
@@ -633,7 +632,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2024.10</span>
@@ -648,7 +647,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2024.09</span>
@@ -663,7 +662,7 @@
 						</div>
 						<div class="resume-wrap d-flex ftco-animate">
 							<div class="icon d-flex align-items-center justify-content-center">
-								<span class="flaticon-ideas"></span>
+								<span class="ion-ios-microphone"></span>
 							</div>
 							<div class="text pl-3">
 								<span class="date">2024.04</span>
