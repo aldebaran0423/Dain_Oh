@@ -1,4 +1,4 @@
- AOS.init({
+AOS.init({
  	duration: 800,
  	easing: 'slide'
  });
@@ -379,7 +379,7 @@ function TxtAppend(el, toAppend, interval=2000, typingSpeed=100) {
 document.addEventListener("DOMContentLoaded", function() {
   const el = document.querySelector(".txt-append");
   if (el) {
-    const words = ["# Data analysis", "# AI", "# Causal Inference", "# Spatial Analysis"];
+    const words = ["#\u00a0Demand-Responsive Transit", "#\u00a0Autonomous Transit", "#\u00a0Causal Inference"];
     new TxtAppend(el, words, 1500, 100);
   }
 });
@@ -476,4 +476,3 @@ $(function() {
   }
 
 });
-
